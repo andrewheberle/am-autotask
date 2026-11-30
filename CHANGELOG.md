@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.16.1](https://github.com/andrewheberle/am-autotask/compare/v0.16.0...v0.16.1) (2026-11-30)
+
+
+### Bug Fixes
+
+* **deps:** update cgr.dev/chainguard/static:latest docker digest to 599c3cd ([#97](https://github.com/andrewheberle/am-autotask/issues/97)) ([f4806bf](https://github.com/andrewheberle/am-autotask/commit/f4806bf224285566802c9431dc0be03b8a5dfc2c))
+* **deps:** update module github.com/prometheus/alertmanager to v0.35.0 ([#79](https://github.com/andrewheberle/am-autotask/issues/79)) ([0c6e829](https://github.com/andrewheberle/am-autotask/commit/0c6e8296e45b01744270613f533496e7116bb555))
+* **deps:** update module github.com/prometheus/alertmanager to v0.35.1 ([#96](https://github.com/andrewheberle/am-autotask/issues/96)) ([ebe9317](https://github.com/andrewheberle/am-autotask/commit/ebe9317c1a14681bba1c3dbb987bfc49830e184d))
+
 ## [0.16.0](https://github.com/andrewheberle/am-autotask/compare/v0.15.0...v0.16.0) (2026-11-24)
 
 
