@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.16.2](https://github.com/andrewheberle/am-autotask/compare/v0.16.1...v0.16.2) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** update cgr.dev/chainguard/static:latest docker digest to 218b3cb ([#101](https://github.com/andrewheberle/am-autotask/issues/101)) ([f88aaac](https://github.com/andrewheberle/am-autotask/commit/f88aaacd269c43241b3a12c373fc630cfc790527))
+* **deps:** update go toolchain directive to v1.27.5 ([#104](https://github.com/andrewheberle/am-autotask/issues/104)) ([fb74820](https://github.com/andrewheberle/am-autotask/commit/fb748202628b6d24e90e85e2b083376c9a1fb8ff))
+
 ## [0.16.1](https://github.com/andrewheberle/am-autotask/compare/v0.16.0...v0.16.1) (2026-11-30)
 
 
